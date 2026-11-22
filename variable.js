@@ -1,18 +1,8 @@
-const name="kaveri";
-let course="bca"
-let university="silver oak"
-let skills="js"
-let city="ahmedabad"
+let name="kaveri"
+console.log("name is :",name)
 
+var n="john"
+console.log("name is:",n)
 
-console.log("name:",name)
-console.log("course:",course)
-console.log("university:",university)
-console.log("skills:",skills)
-console.log("city:",city)
-
-
-age=25;
-city='surat'
-console.log("updated age:",age)
-console.log("updated city:",city)
+const age=20
+console.log("age is:",age)
