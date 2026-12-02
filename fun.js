@@ -1,47 +1,54 @@
-//function expression 
- let multiply=function(a,b){
-    return a*b
-}
-let result=multiply(2,3)
-console.log(result)
-
-//arrow function 
-let division =(a,b)=>{
-    return a/b
-}
-let main= division(4,2)
-console.log(main)
-
-//short
-let divisionnn=(a,b)=>  a/b;
-console.log(divisionnn(15,3))
-
-//default parameter
-function welcome(name="guest"){
-    console.log("welcome"+"  "+name)
-}
-welcome("kaveri")
-welcome()
-
-// global scope 
-let age=20;
-function myage(){
-    console.log(age)
-}
-myage()
-
-//local scope
-function mymark(){
-    let mark=35
-    console.log(mark)
-}
-mymark()
-
-//callback 
-function helloo(){
+function greet(){
     console.log("hello")
 }
-function worldd(callback){
-   callback()
+greet()
+
+function addition(){
+    let a=20;
+    let b=50;
+    console.log(a+b);
 }
-worldd(helloo)
+
+function student(){
+   let  name="kaveri";
+    let course="bca";
+    let college="silver oak ";
+    let semester=5;
+    console.log("name is:"+name ,
+        "course is:"+course,
+        "college is:"+college,
+        "semester is :"+semester)
+}
+student()
+
+function example(name){
+    console.log("hello"+ "   "+ name)
+}
+example("kaveri")
+example("john")
+
+function sum(x,y){
+    console.log(x+y)
+
+}
+sum(10,20)
+sum(50,30)
+
+function summ(e,f){
+    return e+f;
+
+}
+let show=summ(20+30)
+
+function percentage(obtainedmarks,totalmarks){
+    return (obtainedmarks/totalmarks)*100;
+}
+let percent=percentage(450,500)
+
+function square(q) {
+    return q * q;
+}
+
+let ans = square(5);
+
+console.log(ans);
