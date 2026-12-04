@@ -13,3 +13,11 @@ let sqaure=num=>{
     return num*num;
 }
 console.log(sqaure(52))
+
+let sqqaure=num=> num*num
+console.log(sqqaure(47))
+
+let multiply=(a,b)=>{
+    return a*b;
+}
+console.log(multiply(6,4))
