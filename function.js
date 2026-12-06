@@ -21,3 +21,7 @@ let multiply=(a,b)=>{
     return a*b;
 }
 console.log(multiply(6,4))
+
+
+let addtion=(a,b)=> a+b;
+console.log(addtion(2,5))
