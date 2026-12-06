@@ -1,12 +1,13 @@
-let subjects=["dm","dwdm","science"]
-console.log(subjects)
-//array index
-console.log(subjects[0])
+let mobiles=["samsung","iphone"]
+mobiles.push("realme")
+console.log(mobiles)
+console.log(mobiles.length)
 
-//value change karna 
-subjects[1]="python"
-console.log(subjects)
+let fruits = ["Apple", "Mango"];
 
-//length
-console.log(subjects.length)
+fruits.push("Banana");
+fruits.unshift("Orange");
+fruits.pop();
 
+console.log(fruits);
+console.log(fruits.length);
