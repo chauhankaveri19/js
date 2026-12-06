@@ -17,3 +17,20 @@ console.log(subjects.indexOf("aws"))
 console.log(subjects.includes("aws"))
 console.log(subjects.includes("django"))
 console.log(subjects.splice(0,2))
+
+
+
+//with loop
+//for loop
+let fruuits=["apple","kiwi","orange","mango"]
+for(i=0;i<fruuits.length;i++){
+    console.log(fruuits[i])
+}
+
+let number=[50,60,70,80]
+let total=0;
+for(i=0;i<number.length;i++){
+    total=total+number[i]
+}
+let average=total/number.length
+console.log(average)
