@@ -11,3 +11,9 @@ fruits.pop();
 
 console.log(fruits);
 console.log(fruits.length);
+
+let subjects=["dm","aws","python"]
+console.log(subjects.indexOf("aws"))
+console.log(subjects.includes("aws"))
+console.log(subjects.includes("django"))
+console.log(subjects.splice(0,2))
