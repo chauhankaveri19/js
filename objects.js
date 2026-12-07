@@ -11,3 +11,15 @@ console.log("color:",mobile.color)
 console.log("model:",mobile.model)
 console.log("price:",mobile.price)
 console.log("ram:",mobile.ram)
+
+
+let student={   
+    name:"john",
+    course:"bca",
+
+    introduce:function(){
+        console.log("my name is :"+this.name)
+        console.log("my course is:"+this.course)
+    }
+}
+student.introduce()
