@@ -23,3 +23,39 @@ let student={
     }
 }
 student.introduce()
+
+
+let Student={
+    name:"alice",
+
+    Introduce:function(city){
+        console.log("my name is:"+this.name)
+        console.log("my city is:"+city)
+    }
+}
+Student.Introduce("SURAT")
+Student.Introduce("rajkot")
+
+let Mobile={
+    brand:"iphone",
+
+    showdetail:function(price,color){
+        console.log(this.brand+" price is"+" "+price+"and color is"+" " +color)
+    }
+}
+Mobile.showdetail(50000,"black")
+
+let sale={
+    product:"headphone",
+
+   
+    greet:function(price,discount){
+         let result=(price-discount)
+        console.log("headphone price is  "+" "+price+"discount is:"+" "+discount+"final price is:"+result)
+
+    }
+}
+sale.greet(20000,5000)
+
+
+
